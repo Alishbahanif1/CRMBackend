@@ -1,5 +1,5 @@
-**CRM Backend — ASP.NET Core
-**
+**CRM Backend — ASP.NET Core**
+
 This repository contains the backend implementation of a Customer Relationship Management (CRM) application.
 It was developed as part of a technical assignment for Greybeard Corporate Solutions. The backend exposes RESTful APIs for managing customer data and interacts with a React-based frontend.
 
